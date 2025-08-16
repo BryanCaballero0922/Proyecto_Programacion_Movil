@@ -1,0 +1,20 @@
+{
+  "name": "proyecto_movil",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BryanCaballero0922/Proyecto_Programacion_Movil.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BryanCaballero0922/Proyecto_Programacion_Movil/issues"
+  },
+  "homepage": "https://github.com/BryanCaballero0922/Proyecto_Programacion_Movil#readme",
+  "description": ""
+}
